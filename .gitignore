@@ -1,0 +1,11 @@
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+papers/*.pdf
+data/*.jpg
+data/*.png
+data/*.tif
+data/*.h5
+data/output/
+.DS_Store
